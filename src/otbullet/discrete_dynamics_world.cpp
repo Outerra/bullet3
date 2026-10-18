@@ -102,7 +102,7 @@ bt::external_broadphase* discrete_dynamics_world::create_external_broadphase(con
     bt::external_broadphase* result = nullptr;
     bool is_new = false;
 
-    result = _external_broadphase_pool.add_uninit(&is_new);
+    result = _external_broadphase_pool.add_uninit(is_new);
 
     if (is_new) {
         new (result) bt::external_broadphase(min, max);

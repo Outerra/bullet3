@@ -9,7 +9,7 @@ LOCAL_FILE_PROCWIDE_SINGLETON_DEF(coid::pool<btAlignedObjectArray<const btDbvtNo
 
 btAlignedObjectArray<const btDbvtNode*>& btDbvt::getPooledRayTestStack() 
 {
-    return *_ray_test_stack_pool->create_item();
+    return *_ray_test_stack_pool->get_or_create_item();
 }
 
 //-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
